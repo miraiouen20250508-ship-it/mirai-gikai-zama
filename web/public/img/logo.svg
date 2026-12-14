@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ひまわりと相模川のマーク">
+  <circle cx="24" cy="16" r="6" fill="#7a5200"/>
+  <g fill="#e8a812">
+    <ellipse cx="24" cy="5" rx="3" ry="5"/><ellipse cx="24" cy="27" rx="3" ry="5"/>
+    <ellipse cx="13" cy="16" rx="5" ry="3"/><ellipse cx="35" cy="16" rx="5" ry="3"/>
+    <ellipse cx="16" cy="8" rx="4" ry="3" transform="rotate(-45 16 8)"/><ellipse cx="32" cy="24" rx="4" ry="3" transform="rotate(-45 32 24)"/>
+    <ellipse cx="32" cy="8" rx="4" ry="3" transform="rotate(45 32 8)"/><ellipse cx="16" cy="24" rx="4" ry="3" transform="rotate(45 16 24)"/>
+  </g>
+  <path d="M4 38 Q14 31 24 38 Q34 45 44 38 L44 44 Q34 50 24 44 Q14 38 4 44 Z" fill="#1b5e4b"/>
+</svg>

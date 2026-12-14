@@ -1,0 +1,2312 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "令和8年は臨時会1回・定例会4回の計5会期が開かれ、第4回定例会（11月27日〜12月22日）は開催中です。令和9年第1回定例会は開催予定としてのみ触れています。\n第1回定例会では一般会計534億4,530万5千円（前年度比5.2％増、過去最大）の当初予算を賛成多数で可決し、犯罪被害者等支援条例を全員賛成で制定しました。第3回定例会では令和7年度決算を認定する一方、前議長のハラスメント調査を受けて議員辞職勧告決議と問責決議が全員賛成で可決され、議長・副議長が改選されました。\n上程は議案・報告・請願・陳情・議員提出議案など計160件で、否決6件・不採択6件を含みます。一般質問は定例会4回で延べ75人（12月は通告分）。代表質疑の区分はなく、開会日に総括質疑が行われます。議員全員の個別賛否一覧は公式公表がないため賛否表は作らず、公式表決結果一覧表の区分（全員／多数／少数）と反対会派等の記載の範囲で示しています。公式にない賛否や問答は推測で書いていません。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年第1回臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "startDate": "2026-01-23",
+      "endDate": "2026-01-23",
+      "overview": "令和7年度一般会計補正予算2件（第9号・第10号）が全員賛成で可決された。議員提出の米国によるベネズエラ軍事作戦に関する決議は、新政いさま・自由民主党座間市議団・片岡将志議員が反対し賛成多数で可決され、国際情勢をめぐる意見の分かれが表れた。",
+      "notes": "補正予算の金額・内容は公式表決結果一覧表では確認できなかったため未記載。議員全員の個別賛否一覧は公式公表を確認できず、表決結果一覧表の区分（全員／多数等）と反対会派・議員名の範囲で記載した。",
+      "sourceUrls": [
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/039/hyouketsuR80123.pdf"
+      ],
+      "bills": [
+        {
+          "id": "2026-01-extra1-1",
+          "number": "議案第1号",
+          "title": "令和7年度座間市一般会計補正予算（第9号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/039/hyouketsuR80123.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-01-extra1-2",
+          "number": "議案第2号",
+          "title": "令和7年度座間市一般会計補正予算（第10号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/039/hyouketsuR80123.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-01-extra1-3",
+          "number": "議員提出議案第1号",
+          "title": "米国によるベネズエラ軍事作戦に関する決議について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：新政、自民、片岡）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/039/hyouketsuR80123.pdf",
+          "detailStatus": "pending"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会",
+      "type": "定例会",
+      "status": "held",
+      "startDate": "2026-02-17",
+      "endDate": "2026-03-24",
+      "overview": "令和8年度当初予算を審議する予算議会。一般会計534億4,530万5千円（前年度比5.2％増、過去最大・5年連続増額）、全会計総額891億2,230万4千円（5.1％増）が、日本共産党座間市議団などの反対を受けつつ賛成多数で可決された。重点は小・中学校体育館への空調設置（令和10年度までに全校）、校内教育支援センター全17校配置、小学校給食費の公費負担、生活応援商品券、水道料金減免、公共施設再整備、妊婦健康診査公費負担の増額。総括質疑・委員会質疑では保育士宿舎借り上げ支援、公共施設再整備、危険ブロック塀撤去補助、母子保健などが問われた。一般質問は18人。中東情勢をめぐる決議・意見書が複数提出され、即時停戦を求める決議は全員賛成で可決された一方、外交努力による事態収拾を求める意見書1件は否決されるなど、文案ごとに賛否が分かれた。犯罪被害者等支援条例は全員賛成で成立した。",
+      "notes": "報告第2号は、番号の連番から本会期追加提出の可能性があるが、公式一覧で件名を確認できなかったため未収録。議案第21号など一部案件は公式表決結果表の抽出で賛否内訳を確認できず、voteを空欄とした。議員全員の個別賛否一覧は公式公表を確認できず、表決結果一覧表の区分と反対会派・議員名、議会だよりの会派等別賛否の範囲で記載した。",
+      "sourceUrls": [
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/164/0216_1.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080217.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+        "https://www.city.zama.kanagawa.jp/shigikai/kekka/1013034/1013147.html",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/561/202605158men.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/561/202605151men.pdf"
+      ],
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "議案第3号",
+          "title": "令和7年度座間市一般会計補正予算（第11号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "開会日（2月17日）に即日採決。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080217.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第4号",
+          "title": "令和7年度座間市介護保険事業特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "開会日（2月17日）に即日採決。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080217.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第5号",
+          "title": "令和7年度座間市一般会計補正予算（第12号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第6号",
+          "title": "令和7年度座間市国民健康保険事業特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第7号",
+          "title": "令和7年度座間市介護保険事業特別会計補正予算（第4号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第8号",
+          "title": "令和7年度座間市後期高齢者医療保険事業特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第9号",
+          "title": "令和7年度座間市水道事業会計建設改良積立金の目的外使用について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第10号",
+          "title": "令和8年度座間市一般会計予算",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "summary": "一般会計534億4,530万5千円（前年度比26億2,294万9千円、5.2％増、過去最大・5年連続増額）。全会計総額891億2,230万4千円（5.1％増）。小・中学校体育館への空調設置、校内教育支援センター全17校配置、小学校給食費の公費負担、生活応援商品券、水道料金減免、公共施設再整備、妊婦健康診査公費負担の増額（6万2千円から11万1千円）などが重点。",
+          "discussion": "予算決算常任委員会の総括質疑・委員会質疑では、保育士宿舎借り上げ支援、公共施設再整備、危険ブロック塀撤去補助、母子保健などが問われた（議会だより216号）。日本共産党座間市議団が反対し賛成多数で可決。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第11号",
+          "title": "令和8年度座間市国民健康保険事業特別会計予算",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、長瀨、沖永）",
+          "summary": "127億6,496万1千円（前年度比1.1％増）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第12号",
+          "title": "令和8年度座間市介護保険事業特別会計予算",
+          "result": "原案可決",
+          "vote": "賛成多数",
+          "summary": "118億3,721万8千円（前年度比5.1％増）。反対者の詳細は公式表の抽出で確認できず。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第13号",
+          "title": "令和8年度座間市後期高齢者医療保険事業特別会計予算",
+          "result": "原案可決",
+          "vote": "賛成多数",
+          "summary": "26億1,637万6千円（前年度比17.2％増）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第14号",
+          "title": "令和8年度座間市水道事業会計予算",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "summary": "40億9,989万6千円（前年度比7.6％増）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第15号",
+          "title": "令和8年度座間市公共下水道事業会計予算",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、長瀨、馬場）",
+          "summary": "43億5,854万8千円（前年度比7.5％増）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第16号",
+          "title": "座間市犯罪被害者等支援条例",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第17号",
+          "title": "座間市行政手続条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第18号",
+          "title": "座間市職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第19号",
+          "title": "座間市国民健康保険税条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、沖永ほか）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第20号",
+          "title": "座間市看護師等奨学金貸付条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第21号",
+          "title": "座間市災害見舞金支給条例の一部を改正する条例",
+          "result": "原案可決",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第22号",
+          "title": "座間市介護保険条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第23号",
+          "title": "座間市企業等の新たな企業投資の促進のための支援措置に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第24号",
+          "title": "座間市道の構造の技術的基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第25号",
+          "title": "座間市市営住宅条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第26号",
+          "title": "座間市立スポーツ施設条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第27号",
+          "title": "市道の路線の認定について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "議案第28号",
+          "title": "令和7年度座間市一般会計補正予算（第13号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "追加提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "議案第29号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "追加提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "報告第1号",
+          "title": "専決処分の報告について（工事請負変更契約の締結について）",
+          "result": "報告",
+          "summary": "令和6年度座間市立市民文化会館大規模改修工事（債務負担）の変更契約。請負契約金額24億6,180万円から25億1,350万円へ5,170万円増額。3月24日提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/139/sonota_8_3.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "議員提出議案第2号",
+          "title": "イスラエル、アメリカ及びイランを巡る軍事衝突の即時停戦と外交的解決を求める決議について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "議員提出議案第3号",
+          "title": "生活保護制度の居住地特例に関する改正について慎重な検証と必要な見直しを求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：長瀨）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-31",
+          "number": "議員提出議案第4号",
+          "title": "国民健康保険制度の安定運営に向けた財政支援の拡充と制度改善を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-32",
+          "number": "議員提出議案第5号",
+          "title": "非核三原則の堅持を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：新政）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-33",
+          "number": "議員提出議案第6号",
+          "title": "外交努力により中東地域の早期事態収拾を求める意見書の提出について",
+          "result": "否決",
+          "vote": "賛成少数（反対：公明、新政、自民、あおぞら）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-34",
+          "number": "議員提出議案第7号",
+          "title": "中東情勢の緊迫化に伴う地域の安全確保と平和的解決を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、安海、沖永、退席：長瀨）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-35",
+          "number": "議員提出議案第8号",
+          "title": "対話による外交努力により中東地域における緊張緩和を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：新政）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-36",
+          "number": "議員提出議案第9号",
+          "title": "臓器移植に関わる不正な臓器取引や移植目的の渡航等を防止し、国民が知らずに犯罪に巻き込まれることを防ぐための環境整備等を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（退席：安海、長瀨、沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-37",
+          "number": "陳情第48号",
+          "title": "臓器移植に関わる不正な臓器取引や移植目的の渡航等を防止し、国民が知らずに犯罪に巻き込まれることを防ぐための環境整備等を求める意見書の提出を求める陳情",
+          "result": "採択",
+          "vote": "賛成多数（退席：安海、長瀨、沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-03-regular1-38",
+          "number": "陳情第49号",
+          "title": "国に対し、国民の主食である米の価格を統制することを求める意見書の提出を求める陳情",
+          "result": "不採択",
+          "vote": "賛成少数",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf",
+          "detailStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "member": "馬場佳陽",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "教育行政について／人権に関する施策や取組について／若者や女性への支援について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "髙栁浩子",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "書かないワンストップ窓口について／高齢者の予防接種及びワクチン手帳について／受動喫煙防止措置の具体的な方法について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "伊藤多華",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "熱中症対策の強化について／平和事業と更なる戦没者追悼式の充実について／地域課題について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "守谷浩一",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "キャンプ座間と座間駐屯地をめぐる諸問題について／有機フッ素化合物（PFAS）の問題への対応とかにが沢公園について／地域包括や民生委員児童委員など市内コミュニティの区分けについて／日本国憲法を踏まえた地域活性化について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "星野郁",
+          "faction": "あおぞらひまわりの会",
+          "kind": "一般質問",
+          "topic": "かにが沢公園並びに周辺道路の安全確保及び防犯について／国政選挙における期日前投票所の効果的な設置及び交通手段の提供について／コミュニティバスの利用実態調査について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "長瀨未紗",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "座間市地域福祉計画（第五期）素案について／空き店舗の活用について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "沖永明久",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "基地対策について／国民健康保険事業について／ウォーターPPPについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "美濃口集",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "相模川グラウンドの整備について／ドッグランの設置について／不審者情報の共有について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "京免康彦",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "公共施設の設備更新における発注要件の合理性と地元技術力の活用について／企業版ふるさと納税の現状評価と行政の実行責任について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "内藤幸男",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "幼稚園における「気になる子」への支援体制について／ざま未来プランの中間見直しと実施計画について／座架依橋周辺整備計画の進捗状況と今後の展開について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "髙波貴志",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "共同親権の導入について／救急体制について／林野火災等における危機管理体制について／分散避難について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "片岡将志",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "学校給食費の無償化について／いじめ防止の取組について／庁舎内における政党機関紙の勧誘について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "安海のぞみ",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "基地対策と平和行政について／民生委員児童委員について／子どもの居場所について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "鈴木一寿",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "特殊詐欺被害防止対策等の強化について／SDGs視点による選挙掲示板の再利用等について／公共施設におけるペットボトルキャップの回収等について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "星野久美子",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "後期高齢者医療制度における資格確認書について／視覚障がい児・者への交通安全対策について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "大矢新一郎",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "市有財産の活用について／小荷物専用昇降機（給食用エレベーター）の設置について／選挙におけるポスター掲示場の設置数について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "荻原健司",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "相模が丘地区のまちづくりについて／学童保育について／第51回衆議院議員総選挙について／市長の政治姿勢について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        },
+        {
+          "member": "竹田陽介",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "いじめ・不登校の未然防止と地域コミュニティの再生について／放課後等の居場所づくりの推進について／母校応援ふるさと寄附金制度の導入について／残薬解消に向けた多職種連携の推進について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会",
+      "type": "定例会",
+      "status": "held",
+      "startDate": "2026-06-05",
+      "endDate": "2026-06-30",
+      "overview": "市長提出議案26件を審議し、一般質問は19人。一般会計補正予算（第1号、補正額1,251万6千円、補正後534億5,782万1千円）は全員賛成で可決されたが、総括質疑では企業投資促進事業の奨励金交付事務の処理漏れ（前年度から未処理・未交付）が追及され、市長・部長が組織マネジメント上の課題と受付簿・複数人確認・情報共有による再発防止を答弁した。職員用パソコン調達の競争性・価格も質疑された。農業委員会委員の任命12件など人事案件は全て同意。陳情は地方財政の充実・強化とHPVワクチン男性定期接種化が採択され、mRNAワクチン接種事業中止と平和教育の政治的中立性・安全確保を求める陳情は不採択となった。議員提出意見書では離婚後の養育費確保と消費税減税・インボイス廃止を求める2件が否決された。",
+      "notes": "報告第9号・第10号は、番号の連番から本会期最終日（6月30日）追加提出の可能性があるが、公式一覧で件名を確認できなかったため未収録。議員全員の個別賛否一覧は公式公表を確認できず、表決結果一覧表の区分と反対会派・議員名、議会だよりの会派等別賛否の範囲で記載した。",
+      "sourceUrls": [
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR080605.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+        "https://www.city.zama.kanagawa.jp/shigikai/kekka/1013034/1013634.html",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/898/zama217.pdf"
+      ],
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "議案第30号",
+          "title": "専決処分の承認について（座間市市税条例の一部を改正する条例）",
+          "result": "承認",
+          "vote": "賛成多数（反対：共産、沖永）",
+          "summary": "開会日（6月5日）に即日採決。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR080605.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "議案第31号",
+          "title": "専決処分の承認について（座間市国民健康保険税条例の一部を改正する条例）",
+          "result": "承認",
+          "vote": "全員賛成",
+          "summary": "開会日（6月5日）に即日採決。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR080605.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第32号",
+          "title": "令和8年度座間市一般会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "補正額1,251万6千円、補正後534億5,782万1千円。企業投資促進事業費1,000万円など。",
+          "discussion": "総括質疑では、企業投資促進事業の奨励金交付事務の処理漏れ（前年度から未処理・未交付が判明）が追及され、市長・部長は組織マネジメント上の課題と、受付簿・複数人確認・情報共有による再発防止を答弁した（議会だより217号）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第33号",
+          "title": "座間市職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第34号",
+          "title": "財産の取得について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "高規格救急自動車、1,966万8千円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第35号",
+          "title": "財産の取得について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "小学校給食用食器ほか、2,065万6,317円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第36号",
+          "title": "財産の取得について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "小・中学校学習用端末（ChromeOS）、4億9,146万5,260円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第37号",
+          "title": "市道の路線の認定について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "議案第38号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "追加提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "議案第39号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "議案第40号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "議案第41号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "議案第42号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "議案第43号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "議案第44号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "議案第45号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-17",
+          "number": "議案第46号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-18",
+          "number": "議案第47号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-19",
+          "number": "議案第48号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-20",
+          "number": "議案第49号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-21",
+          "number": "議案第50号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-22",
+          "number": "議案第51号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-23",
+          "number": "議案第52号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-24",
+          "number": "議案第53号",
+          "title": "人権擁護委員の推薦について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-25",
+          "number": "議案第54号",
+          "title": "人権擁護委員の推薦について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-26",
+          "number": "議案第55号",
+          "title": "人権擁護委員の推薦について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-27",
+          "number": "報告第3号",
+          "title": "令和7年度座間市一般会計継続費繰越計算書について",
+          "result": "報告",
+          "summary": "翌年度逓次繰越額5,811万5千円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-28",
+          "number": "報告第4号",
+          "title": "令和7年度座間市一般会計繰越明許費繰越計算書について",
+          "result": "報告",
+          "summary": "生活応援商品券事業費ほか6事業、23億2,268万3,128円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-29",
+          "number": "報告第5号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-30",
+          "number": "報告第6号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-31",
+          "number": "報告第7号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-32",
+          "number": "報告第8号",
+          "title": "専決処分の報告について（座間市特定教育・保育及び特定地域型保育に係る保護者負担額等に関する条例の一部を改正する条例）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-33",
+          "number": "陳情第50号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情",
+          "result": "採択",
+          "vote": "賛成多数（退席：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-34",
+          "number": "陳情第51号",
+          "title": "国に対し、mRNAワクチン（レプリコンワクチンを含む）接種事業中止を求める意見書の提出を求める陳情",
+          "result": "不採択",
+          "vote": "賛成なし",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-35",
+          "number": "陳情第52号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "不採択",
+          "vote": "賛成少数",
+          "discussion": "平和教育の政治的中立性をめぐって討論が行われた（議会だより217号）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-36",
+          "number": "陳情第53号",
+          "title": "国に対し、HPVワクチンの男性に対する定期接種化を求める意見書の提出を求める陳情",
+          "result": "採択",
+          "vote": "賛成多数（反対：長瀨、片岡、退席：沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-37",
+          "number": "議員提出議案第10号",
+          "title": "住まいの安定と居住支援の抜本的強化を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：馬場、片岡）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-38",
+          "number": "議員提出議案第11号",
+          "title": "全てのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-39",
+          "number": "議員提出議案第12号",
+          "title": "ドナーミルクの利用拡大を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-40",
+          "number": "議員提出議案第13号",
+          "title": "国会議員による自衛隊に関する不適切発言に抗議し、自衛官の名誉と尊厳を守ることを求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、長瀨、馬場、沖永、退席：安海）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-41",
+          "number": "議員提出議案第14号",
+          "title": "皇室の伝統に基づく安定的皇位継承を確保するための法整備の早期実現を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、安海、長瀨、馬場、沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-42",
+          "number": "議員提出議案第15号",
+          "title": "離婚後の養育費の確保に向けた制度整備を求める意見書の提出について",
+          "result": "否決",
+          "vote": "賛成少数（反対：新政、自民、あおぞら、片岡、熊切）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-43",
+          "number": "議員提出議案第16号",
+          "title": "国家公務員及び地方公務員の技術職に対する資格手当制度の創設等を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-44",
+          "number": "議員提出議案第17号",
+          "title": "消費税減税とインボイス制度廃止で暮らしと営業を守る意見書の提出について",
+          "result": "否決",
+          "vote": "賛成少数（反対：公明、新政、自民、長瀨、片岡、熊切）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-45",
+          "number": "議員提出議案第18号",
+          "title": "特別市の法制化に反対する意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-46",
+          "number": "議員提出議案第19号",
+          "title": "地方財政の充実・強化を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（退席：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-06-regular2-47",
+          "number": "議員提出議案第20号",
+          "title": "国に対し、HPVワクチンの男性に対する定期接種化を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：長瀨、片岡、退席：沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf",
+          "detailStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "member": "髙栁浩子",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "地域で支えるごみ集積所の維持管理と市民負担軽減について／放課後等デイサービスの取組と支援の充実について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "鈴木一寿",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "地下水保全と市民の安心につながる水質管理について／災害時に迷わない地域防災環境の整備について／地震災害から市民の命を守る木造住宅耐震化の推進について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "星野久美子",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "加齢性難聴者への補聴器購入費助成について／学校給食について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "星野郁",
+          "faction": "あおぞらひまわりの会",
+          "kind": "一般質問",
+          "topic": "一般廃棄物集積所におけるカラス対策について／相武台前駅南口駅前広場予定地の活用検討状況について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "長瀨未紗",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "子育て支援について／認知症施策の推進について／校内教育支援センターと不登校児童・生徒及びその保護者への支援について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "沖永明久",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "ナフサショックについて／ざま共創官民連携窓口と協働事業について／相武台前駅南口駅前広場について／下水道ウォーターPPPについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "大矢新一郎",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "本市の農業政策について／美化デーについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "美濃口集",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "本市におけるネーミングライツについて／小・中学生が大会等に参加した場合の出席の取扱いについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "髙波貴志",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "児童ホームの入所要件について／火山災害対策について／消防団協力事業所表示制度について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "吉田義人",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "中学校の部活動における地域移行について／行政と自治会の在り方について／持続可能な下水道施設の維持管理について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "片岡将志",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "電子投票制度の活用可能性について／スカイアリーナ座間におけるキャッシュレス化とホームページの改善について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "安海のぞみ",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "基地対策と平和行政について／福祉行政について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "馬場佳陽",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "離婚前後の家庭への支援について／障がい者福祉の担い手確保について／訪問系サービスを提供する事業者の訪問時における駐車場の確保について／子どもの居場所及び遊び場について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "熊切和人",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "安全・安心なまちづくりについて／市有財産への建築等の有効利活用について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "伊藤多華",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "地元建設業者の公共工事の発注及び入札について／高齢者等の交通弱者の移動手段について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "守谷浩一",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "ナフサショック対策と地域経済の活性化について／基地対策と非核平和行政について／保育行政と児童ホームについて／ウォーターPPPについて／本市の学校再編計画問題について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "京免康彦",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "デジタル行政サービスにおける障害発生時の危機管理と市民対応について／特別市制度の法制化に関する本市の認識と広域行政への影響について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "内藤幸男",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "不登校支援から学び保障へ、取り残さない教育支援の可能性について／座間駅周辺の坂道対策について／単身高齢者の最期について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        },
+        {
+          "member": "竹田陽介",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "持続可能な都市経営について／シニア世代の就労支援の活性化について／ニューロダイバーシティについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会",
+      "type": "定例会",
+      "status": "held",
+      "startDate": "2026-08-26",
+      "endDate": "2026-09-30",
+      "overview": "令和7年度決算を審議する決算議会。一般会計決算は歳入559億7,404万2,383円（前年度比4.5％増）、歳出534億7,214万9,006円（同4.5％増）で、日本共産党座間市議団の反対を受けつつ認定された。特別会計・公営企業会計の決算も全て認定され、不認定はなかった。財政力指数0.823、経常収支比率95.5％。総括質疑では決算の特徴・財政運営、ざま未来プラン中間見直し、公共施設再整備・ファシリティマネジメントなどが問われた。一般会計補正予算（第3号、補正額17億4,563万円、補正後552億2,489万7千円）は全員賛成で可決。一般質問は20人。会期中に議長・副議長が改選され、竹田陽介議長・伊藤多華副議長となった。前議長のハラスメント等調査報告を受け、熊切和人議員への辞職勧告決議と荻原健司議員への問責決議が全員賛成で可決された。請願「（仮称）座間市納税者憲章」の制定は採択、陳情は7件中4件が採択され、加齢性難聴者の補聴器購入助成は可否同数・議長裁決で採択、PFAS汚染の原因究明・市民健康調査を求める陳情は不採択となった。議員提出意見書では選択的夫婦別姓の法制化が可否同数・議長裁決で否決された。",
+      "notes": "報告第20号は、番号の連番から本会期最終日（9月30日）追加提出の可能性があるが、公式一覧で件名を確認できなかったため未収録。陳情第57号は議会だより218号との照合で不採択と確認したが、賛否内訳は確認できなかった。議員全員の個別賛否一覧は公式公表を確認できず、表決結果一覧表の区分と反対会派・議員名、議会だよりの会派等別賛否の範囲で記載した。",
+      "sourceUrls": [
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyouketsuR080826.pdf",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+        "https://www.city.zama.kanagawa.jp/shigikai/kekka/1013034/1013884.html",
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/240/gikaidayori218.pdf"
+      ],
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "議案第56号",
+          "title": "令和8年度座間市一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "開会日（8月26日）に即日採決。補正額2,144万6千円、補正後534億7,926万7千円。全国消防操法大会、市営栗原住宅修繕など。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyouketsuR080826.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "議案第57号",
+          "title": "令和7年度座間市一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "vote": "賛成多数（反対：共産）",
+          "summary": "歳入559億7,404万2,383円（前年度比4.5％増）、歳出534億7,214万9,006円（同4.5％増）。市税211億7,486万553円（同5.2％増）。財政力指数0.823、実質収支比率5.3％、経常収支比率95.5％、実質公債費比率2.0％。",
+          "discussion": "総括質疑では決算の特徴・財政運営、ざま未来プラン中間見直し、公共施設再整備・ファシリティマネジメント、図書返却ポストなどが問われた（議会だより218号）。日本共産党座間市議団が反対し認定された。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "議案第58号",
+          "title": "令和7年度座間市国民健康保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "vote": "賛成多数（反対：共産、沖永）",
+          "summary": "歳入126億2,067万8,341円、歳出124億7,541万2,408円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第59号",
+          "title": "令和7年度座間市介護保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "vote": "賛成多数（反対：共産、沖永）",
+          "summary": "歳入114億5,981万4,661円、歳出110億2,172万2,735円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第60号",
+          "title": "令和7年度座間市後期高齢者医療保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "vote": "賛成多数（反対：共産、沖永）",
+          "summary": "歳入24億4,692万188円、歳出22億9,684万6,476円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第61号",
+          "title": "令和7年度座間市水道事業会計決算の認定及び剰余金の処分について",
+          "result": "認定及び原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第62号",
+          "title": "令和7年度座間市公共下水道事業会計決算の認定及び剰余金の処分について",
+          "result": "認定及び原案可決",
+          "vote": "賛成多数（反対：共産、沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第63号",
+          "title": "令和8年度座間市一般会計補正予算（第3号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "補正額17億4,563万円、補正後552億2,489万7千円。旧相武台・旧中原プール解体、水道料金減免2か月延長など。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第64号",
+          "title": "令和8年度座間市国民健康保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第65号",
+          "title": "令和8年度座間市介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第66号",
+          "title": "令和8年度座間市後期高齢者医療保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第67号",
+          "title": "令和8年度座間市水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "議案第68号",
+          "title": "座間市附属機関の設置に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：安海、馬場）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "議案第69号",
+          "title": "座間市児童ホーム入所に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産、長瀨、馬場、片岡、沖永、退席：安海）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "議案第70号",
+          "title": "財産の取得について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "議案第71号",
+          "title": "財産の取得について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：共産）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "議案第72号",
+          "title": "座間市立生きがいセンター指定管理者の指定について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "議案第73号",
+          "title": "座間市営さがみ野自転車駐車場指定管理者の指定について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "議案第74号",
+          "title": "座間市立コミュニティセンター指定管理者の指定について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "議案第75号",
+          "title": "座間市立市民交流プラザ指定管理者の指定について",
+          "result": "原案可決",
+          "vote": "賛成多数（退席：沖永）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "議案第76号",
+          "title": "市道の路線の認定について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "議案第77号",
+          "title": "工事請負変更契約の締結について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "追加提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "議案第78号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "summary": "追加提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "議案第79号",
+          "title": "監査委員の選任について",
+          "result": "同意",
+          "vote": "全員賛成",
+          "summary": "追加提出。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "報告第11号",
+          "title": "令和7年度決算に基づく健全化判断比率について",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-26",
+          "number": "報告第12号",
+          "title": "令和7年度決算に基づく資金不足比率について",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-27",
+          "number": "報告第13号",
+          "title": "専決処分の報告について（工事請負変更契約の締結について）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-28",
+          "number": "報告第14号",
+          "title": "専決処分の報告について（工事請負変更契約の締結について）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-29",
+          "number": "報告第15号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-30",
+          "number": "報告第16号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-31",
+          "number": "報告第17号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-32",
+          "number": "報告第18号",
+          "title": "専決処分の報告について（座間市認可地縁団体に関する印鑑条例の一部を改正する条例）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-33",
+          "number": "報告第19号",
+          "title": "専決処分の報告について（座間市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-34",
+          "number": "請願第1号",
+          "title": "「（仮称）座間市納税者憲章」の制定を求める請願",
+          "result": "採択",
+          "vote": "賛成多数（反対：馬場、沖永、退席：安海）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-35",
+          "number": "陳情第54号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める陳情",
+          "result": "採択",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-36",
+          "number": "陳情第55号",
+          "title": "令和9年度における障害者の医療費助成制度についての陳情",
+          "result": "採択",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-37",
+          "number": "陳情第56号",
+          "title": "令和9年度における透析患者の通院への助成についての陳情",
+          "result": "採択",
+          "vote": "賛成多数（反対：新政、自民）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-38",
+          "number": "陳情第57号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書の提出を求める陳情",
+          "result": "不採択",
+          "summary": "議会だより218号の審議結果（陳情7件中4件採択）との照合により不採択と確認。賛否内訳は公式表の抽出で確認できなかった。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-39",
+          "number": "陳情第58号",
+          "title": "加齢性難聴者の補聴器購入に市独自の助成を求める陳情",
+          "result": "採択",
+          "vote": "可否同数・議長裁決で採択（反対：新政、自民、安海、片岡）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-40",
+          "number": "陳情第59号",
+          "title": "PFAS有機フッ素化合物（PFOS、PFOA、PFHxS等）汚染の原因究明と市民健康調査（血中濃度検査）等を求める陳情",
+          "result": "不採択",
+          "vote": "賛成少数（反対：公明、新政、自民、あおぞら）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-41",
+          "number": "陳情第60号",
+          "title": "市立小・中学校における学力低迷の常態化に対する市長の任命・予算編成責任の追及及び教育委員会による実効性のある学力向上具体策の提示を求める陳情",
+          "result": "不採択",
+          "vote": "賛成なし",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-42",
+          "number": "議員提出議案第21号",
+          "title": "熊切和人議員に対する議員辞職勧告決議について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "summary": "前議長のハラスメント等調査報告を受けたもの。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/084/gitei_21.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-43",
+          "number": "議員提出議案第22号",
+          "title": "荻原健司議員に対する問責決議について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/084/gitei_22.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-44",
+          "number": "議員提出議案第23号",
+          "title": "障害福祉サービス等報酬に賃金・物価上昇を適切に反映する仕組みの構築を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-45",
+          "number": "議員提出議案第24号",
+          "title": "防災庁の発足を見据えた地方自治体との連携強化及び防災体制の抜本的強化を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-46",
+          "number": "議員提出議案第25号",
+          "title": "夏休み中の子どもの貧困対策及び緊急セーフティネットの強化を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：安海、馬場）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-47",
+          "number": "議員提出議案第26号",
+          "title": "化学物質過敏症に関する対策強化を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-48",
+          "number": "議員提出議案第27号",
+          "title": "選択的夫婦別姓制度の法制化を求める意見書の提出について",
+          "result": "否決",
+          "vote": "可否同数・議長裁決で否決（反対：新政、自民、あおぞら、片岡）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-49",
+          "number": "議員提出議案第28号",
+          "title": "公務員の予備自衛官等への任用に関する意見書の提出について",
+          "result": "否決",
+          "vote": "賛成少数（反対：公明、新政、自民、あおぞら、片岡）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-50",
+          "number": "議員提出議案第29号",
+          "title": "経営・管理ビザの厳格化と在留許可手数料に関する意見書の提出について",
+          "result": "否決",
+          "vote": "賛成少数（反対：公明、新政、自民、あおぞら、片岡）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-51",
+          "number": "議員提出議案第30号",
+          "title": "学習指導要領の改訂にあたり、歯止め規定の撤廃と包括的性教育の導入を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "賛成多数（反対：公明、自民、あおぞら）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-09-regular3-52",
+          "number": "議員提出議案第31号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める意見書の提出について",
+          "result": "原案可決",
+          "vote": "全員賛成",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf",
+          "detailStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "member": "星野久美子",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "乳がん検診費用の助成について／公共施設のトイレについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "星野郁",
+          "faction": "あおぞらひまわりの会",
+          "kind": "一般質問",
+          "topic": "市内における交通環境の整備について／座間市LINE公式アカウントについて／総合防災備蓄倉庫について／ざま未来プラン基本構想中間見直し素案について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "長瀨未紗",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "特別支援教育について／有機フッ素化合物（PFAS）への対策について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "沖永明久",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "第五次座間市総合計画実施計画策定方針について／今後のインフラ整備の優先順位について／相模原市におけるデータセンターの建設と本市地下水への影響について／下水道ウォーターPPPについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "美濃口集",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "公共施設の大規模改修について／新たな財源確保策について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "京免康彦",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "災害時における支援物資の物流体制の実効性について／立野台公園の再生と将来像について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "竹田陽介",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "商店街支援制度の再構築について／立地適正化計画の策定について／未成年者のSNS及びデジタル端末の利用について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "吉田義人",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "地域活動団体について／市有債権の回収について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "片岡将志",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "行政評価システムの充実について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "安海のぞみ",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "基地対策と平和行政について／学校体育施設開放事業について／生命（いのち）の安全教育について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "馬場佳陽",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "座間市都市マスタープラン及び地域公共交通について／子どもの意見聴取の機会の確保について／公共施設のこれからについて／市営住宅について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "熊切和人",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "市内野球場の整備と安全対策について／市役所職員駐輪場の整備における不適切な事務執行について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "髙栁浩子",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "不登校児童・生徒等における学校健康診断の受診機会確保について／登下校時における熱中症対策の強化について／広域連携と地域公共交通の充実について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "伊藤多華",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "座間市高齢者あんしん自分登録のアップグレードについて／認知症になっても安心して暮らし続けられる座間市を目指すことについて／子どもの命を守る自殺対策の強化について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "守谷浩一",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "国際基準を踏まえた防災・減災対策について／有機フッ素化合物汚染への対応について／児童ホームについて／市内の生活環境の改善について／学校再編と少人数学級について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "大矢新一郎",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "西部地域の公共交通政策について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "荻原健司",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "水道事業について／伝統文化の継承と発展について／消防操法大会について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "髙波貴志",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "芹沢地域の交通安全対策について／人生の最終段階における救急活動について／子どもの居場所づくりについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "内藤幸男",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "稼げる自治体への変革について／持続可能な水供給を目指した多元給水体制について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        },
+        {
+          "member": "鈴木一寿",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "社会的孤立や生きづらさを抱える若者への支援について／市民に分かりやすい動物に関する情報提供について／家庭から排出される不用な園芸用土の適正処理について／座間市LINE公式アカウントについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第4回定例会",
+      "type": "定例会",
+      "status": "ongoing",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-22",
+      "overview": "11月27日に開会し、12月3日・4日・7日に一般質問（18人）、12月22日に討論・採決・閉会の予定で、調査時点（2026年12月14日）では未議決。11月27日提出の市長提出議案17件と報告3件を収録した。一般会計補正予算（第4号）は補正額3億4,002万4千円、補正後555億6,492万1千円で、給与改定・人事異動に伴う人件費のほか、コミュニティセンター大規模改修と消防団施設整備の減額を含む。総括質疑では、資材不足・価格高騰を理由に2件の工事の今年度執行を中止することなどが問われた。人事院勧告に基づく職員給与条例改正（給料表平均3.20％引上げ）、議員・特別職の期末手当引上げ、「こども誰でも通園制度」の運営基準条例、市立東原保育園の廃止、第五次座間市総合計画基本構想の中間見直しなどが審議されている。",
+      "notes": "調査時点（2026年12月14日）で公式に確認できたのは11月27日提出分（議案第80〜96号、報告第21〜23号）のみ。追加提出議案・請願・陳情・議員提出議案は公式一覧で確認できなかったため未収録で、12月22日の採決後に表決結果一覧表で確認する必要がある。定例記者会見ページの見出しは「第3回定例会（12月）」と表記されているが、概要資料本文は「第4回定例会（12月）」であり、本会期が第4回定例会である。",
+      "sourceUrls": [
+        "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+        "https://www.city.zama.kanagawa.jp/shisei/kishakaiken/r8/1014284.html",
+        "https://www.city.zama.kanagawa.jp/shigikai/nittei/1011012.html"
+      ],
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "議案第80号",
+          "title": "令和8年度座間市一般会計補正予算（第4号）",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "補正額3億4,002万4千円、補正後555億6,492万1千円。給与改定・人事異動に伴う人件費、コミュニティセンター大規模改修・消防団施設整備の減額など。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "議案第81号",
+          "title": "令和8年度座間市国民健康保険事業特別会計補正予算（第2号）",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "5億7,109万1千円増、補正後134億3,131万7千円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第82号",
+          "title": "令和8年度座間市介護保険事業特別会計補正予算（第2号）",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "1,809万9千円増。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第83号",
+          "title": "令和8年度座間市後期高齢者医療保険事業特別会計補正予算（第2号）",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "136万3千円増。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第84号",
+          "title": "令和8年度座間市水道事業会計補正予算（第2号）",
+          "result": "審議中（2026年12月22日採決予定）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第85号",
+          "title": "令和8年度座間市公共下水道事業会計補正予算（第1号）",
+          "result": "審議中（2026年12月22日採決予定）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第86号",
+          "title": "座間市特定乳児等通園支援事業の運営に関する基準を定める条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "「こども誰でも通園制度」の運営基準。施行は令和9年4月1日予定。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第87号",
+          "title": "座間市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "期末手当の引上げ（令和8年度12月期2.275月から2.325月）。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第88号",
+          "title": "座間市非常勤特別職職員の報酬等に関する条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "投票立会人の報酬に関する改正。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第89号",
+          "title": "座間市常勤特別職職員の給与に関する条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "期末手当の引上げ。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第90号",
+          "title": "座間市職員の給与に関する条例及び座間市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "人事院勧告に基づく改正。給料表平均3.20％引上げ、特別給4.65月から4.70月。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "議案第91号",
+          "title": "座間市職員の特殊勤務手当に関する条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "災害応急作業等手当の引上げ。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "議案第92号",
+          "title": "座間市立保育所設置条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "市立東原保育園の廃止。施行は令和9年4月1日予定。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "議案第93号",
+          "title": "座間市国民健康保険条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "新型コロナウイルス感染症に係る傷病手当金の規定の削除。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "議案第94号",
+          "title": "座間市火災予防条例の一部を改正する条例",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "排気ダクト等の管理規定の追加。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "議案第95号",
+          "title": "市道の路線の認定について",
+          "result": "審議中（2026年12月22日採決予定）",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "議案第96号",
+          "title": "第五次座間市総合計画基本構想の変更について",
+          "result": "審議中（2026年12月22日採決予定）",
+          "summary": "ざま未来プランの中間見直し。まちづくり指標の追加・変更。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "報告第21号",
+          "title": "専決処分の報告について（工事請負変更契約の締結について）",
+          "result": "報告",
+          "summary": "旭小学校エレベーター設置工事。請負契約金額2億3,012万円から2億4,057万円へ変更。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "報告第22号",
+          "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+          "result": "報告",
+          "summary": "損害賠償額1,470円。",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "報告第23号",
+          "title": "専決処分の報告について（座間市景観条例の一部を改正する条例）",
+          "result": "報告",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf",
+          "detailStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "member": "松橋淳郎",
+          "faction": "あおぞらひまわりの会",
+          "kind": "一般質問",
+          "topic": "相武台前駅周辺の環境整備について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "長瀨未紗",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "生活困窮者自立支援事業について／児童ホームについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "沖永明久",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "地域コミュニティについて／雨水対策について／下水道ウォーターPPPについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "美濃口集",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "スポーツ施設の広告収入について／部活動の地域展開について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "京免康彦",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "コミュニティバス事業の見直しについて／災害時に機能する避難所運営体制の構築について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "吉田義人",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "下水道行政について／保育行政について／市民の移動手段の在り方について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "髙波貴志",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "市役所職員用駐輪場の整備における不適切な事務執行及び組織の管理監督体制について／座間市学校再編計画について／災害時における要配慮者の避難支援体制の充実について／地域における伝統文化の継承と地域行事の開催支援について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "片岡将志",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "ほねごりスカイアリーナの体育室における水分補給及び熱中症対策について／道路及び公園施設等の損傷に関する市民通報制度の充実について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "安海のぞみ",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "基地対策と平和行政について／ハーモニーホール座間について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "馬場佳陽",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "座間市地域防災計画について／公共施設の整備と今後の在り方について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "髙栁浩子",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "児童ホームの待機児童解消について／骨粗しょう症の早期発見に向けた検診機会の拡充について／豊かで楽しい給食の時間を過ごせる環境づくりについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "鈴木一寿",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "防災庁の発足を踏まえた本市における防災体制の強化について／市内に残存する防空壕等の実態把握と安全対策について／行政情報システムの障害に伴う市民への影響と再発防止策について／入院時における医療費等の負担増加と市民生活への影響について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "守谷浩一",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "市長の政治姿勢について／基地問題と米陸軍司令部移転反対運動について／公共交通と敬老パスについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "星野郁",
+          "faction": "あおぞらひまわりの会",
+          "kind": "一般質問",
+          "topic": "座間市電気自動車等用充電設備導入支援補助金について／安全・安心な生活環境の整備について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "大矢新一郎",
+          "faction": "新政いさま",
+          "kind": "一般質問",
+          "topic": "中小企業支援について／交通安全施策における横断歩道周辺の道路整備について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "内藤幸男",
+          "faction": "自由民主党座間市議団",
+          "kind": "一般質問",
+          "topic": "災害時における地域水源の有効活用と応急給水体制の強化について／こども・若者の声を生かしたまちづくりについて／シティプロモーションについて",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "加藤学",
+          "faction": "座間市公明党",
+          "kind": "一般質問",
+          "topic": "保育所等入所の仕組みの周知と待機・保留実態の把握について／発達障がいのある方への途切れない支援について／急坂のある住宅地における高齢者移動支援について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        },
+        {
+          "member": "星野久美子",
+          "faction": "日本共産党座間市議団",
+          "kind": "一般質問",
+          "topic": "こども性暴力防止法について／家庭ごみの収集方法について",
+          "sourceUrl": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年第1回定例会",
+      "type": "定例会",
+      "status": "upcoming",
+      "startDate": null,
+      "endDate": null,
+      "overview": "開催予定。定例会は例年3月・6月・9月・12月に召集され、第1回定例会は翌年度当初予算を審議する予算議会となる。",
+      "notes": "調査時点（2026年12月14日）で具体的な会期日程は公式サイトで確認できなかったため、日程は未公表として記載し、議案等の資料は入れていない。",
+      "sourceUrls": [
+        "https://www.city.zama.kanagawa.jp/shigikai/nittei/1011012.html"
+      ],
+      "bills": [],
+      "questions": []
+    }
+  ],
+  "members": [
+    {
+      "name": "安海のぞみ",
+      "role": "議員",
+      "faction": "会派に属さない議員"
+    },
+    {
+      "name": "長瀨未紗",
+      "role": "議員",
+      "faction": "会派に属さない議員"
+    },
+    {
+      "name": "馬場佳陽",
+      "role": "議員",
+      "faction": "会派に属さない議員"
+    },
+    {
+      "name": "片岡将志",
+      "role": "議員",
+      "faction": "会派に属さない議員"
+    },
+    {
+      "name": "守谷浩一",
+      "role": "議員",
+      "faction": "日本共産党座間市議団"
+    },
+    {
+      "name": "星野久美子",
+      "role": "議員",
+      "faction": "日本共産党座間市議団"
+    },
+    {
+      "name": "松橋淳郎",
+      "role": "議員",
+      "faction": "あおぞらひまわりの会"
+    },
+    {
+      "name": "星野郁",
+      "role": "議員",
+      "faction": "あおぞらひまわりの会"
+    },
+    {
+      "name": "内藤幸男",
+      "role": "議員",
+      "faction": "自由民主党座間市議団"
+    },
+    {
+      "name": "髙波貴志",
+      "role": "議員",
+      "faction": "自由民主党座間市議団"
+    },
+    {
+      "name": "大矢新一郎",
+      "role": "議員",
+      "faction": "新政いさま"
+    },
+    {
+      "name": "美濃口集",
+      "role": "議員",
+      "faction": "新政いさま"
+    },
+    {
+      "name": "髙栁浩子",
+      "role": "議員",
+      "faction": "座間市公明党"
+    },
+    {
+      "name": "鈴木一寿",
+      "role": "議員",
+      "faction": "座間市公明党"
+    },
+    {
+      "name": "沖永明久",
+      "role": "議員",
+      "faction": "会派に属さない議員"
+    },
+    {
+      "name": "吉田義人",
+      "role": "議員",
+      "faction": "自由民主党座間市議団"
+    },
+    {
+      "name": "竹田陽介",
+      "role": "議長",
+      "faction": "会派に属さない議員"
+    },
+    {
+      "name": "荻原健司",
+      "role": "議員",
+      "faction": "新政いさま"
+    },
+    {
+      "name": "京免康彦",
+      "role": "議員",
+      "faction": "新政いさま"
+    },
+    {
+      "name": "伊藤多華",
+      "role": "副議長",
+      "faction": "座間市公明党"
+    },
+    {
+      "name": "加藤学",
+      "role": "議員",
+      "faction": "座間市公明党"
+    }
+  ],
+  "memberNote": "定数22人・現員21人（議席番号16は欠員。公式議員名簿・議席番号順、2026年12月14日確認）。議長は竹田陽介議員（会派に属さない議員）、副議長は伊藤多華議員（座間市公明党）。2026年9月30日の第3回定例会最終日に正副議長選挙が行われ就任（市議会だより令和8年11月15日号）。それ以前は松橋淳郎議長・加藤学副議長だった。熊切和人議員は2026年9月30日に議員辞職が許可された（同日、議員辞職勧告決議を可決）。会派は公式名簿の現況。代表質疑という区分はなく、各定例会開会日に市長提出議案等に対する『総括質疑』（各会派代表等）が行われる。第4回（12月）定例会は2026年11月27日開会・12月22日閉会予定で開催中のため、一般質問は通告分のみ（答弁要旨なし）。質問・答弁要旨は、市議会だより（第216号・第217号・第218号）の縦組みPDFからテキスト抽出が判読不能なため本JSONでは省略し、通告項目を全件掲載した（要旨は詳しい版で会議録・議会だより原紙から補う想定）。",
+  "sources": [
+    {
+      "label": "令和8年第1回（3月）定例会 一般質問通告内容一覧（公式PDF）",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/172/ippanshitsumon080217.pdf"
+    },
+    {
+      "label": "令和8年第2回（6月）定例会 一般質問通告内容一覧（公式PDF）",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/645/ippansitumonR80605.pdf"
+    },
+    {
+      "label": "令和8年第3回（9月）定例会 一般質問通告内容一覧（公式PDF）",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/885/ippansitumonR80826.pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 一般質問通告内容一覧（公式PDF）",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/270/ippansitumonR81127.pdf"
+    },
+    {
+      "label": "市議会議員名簿（議席番号順）",
+      "url": "https://www.city.zama.kanagawa.jp/shigikai/giin/1005885.html"
+    },
+    {
+      "label": "市議会だより令和8年11月15日号（9月定例会）",
+      "url": "https://www.city.zama.kanagawa.jp/shigikai/dayori/1013120/1014240.html"
+    },
+    {
+      "label": "市議会定例会の日程（第4回定例会）",
+      "url": "https://www.city.zama.kanagawa.jp/shigikai/nittei/1011012.html"
+    },
+    {
+      "label": "令和8年第1回臨時会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/039/hyouketsuR80123.pdf"
+    },
+    {
+      "label": "令和8年第1回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/164/0216_1.pdf"
+    },
+    {
+      "label": "令和8年第1回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080217.pdf"
+    },
+    {
+      "label": "令和8年第1回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/147/hyouketsuR080324.pdf"
+    },
+    {
+      "label": "令和8年第1回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/shigikai/kekka/1013034/1013147.html"
+    },
+    {
+      "label": "令和8年第1回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/561/202605158men.pdf"
+    },
+    {
+      "label": "令和8年第1回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/561/202605151men.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/665/0606.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR080605.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/634/hyouketsuR8.6.30.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/shigikai/kekka/1013034/1013634.html"
+    },
+    {
+      "label": "令和8年第2回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/898/zama217.pdf"
+    },
+    {
+      "label": "令和8年第3回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/951/0820_01_02.pdf"
+    },
+    {
+      "label": "令和8年第3回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyouketsuR080826.pdf"
+    },
+    {
+      "label": "令和8年第3回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/013/884/hyoketsuR80930.pdf"
+    },
+    {
+      "label": "令和8年第3回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/shigikai/kekka/1013034/1013884.html"
+    },
+    {
+      "label": "令和8年第3回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/240/gikaidayori218.pdf"
+    },
+    {
+      "label": "令和8年第4回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/014/284/1124_1.pdf"
+    },
+    {
+      "label": "令和8年第4回定例会 公式資料",
+      "url": "https://www.city.zama.kanagawa.jp/shisei/kishakaiken/r8/1014284.html"
+    }
+  ]
+}
